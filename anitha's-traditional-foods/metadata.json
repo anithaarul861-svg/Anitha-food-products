@@ -1,0 +1,6 @@
+{
+  "name": "Anitha's Traditional Foods",
+  "description": "A dark-luxury heritage-food e-commerce website crafting ancestral recipes, preserved in glass and shadow.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
